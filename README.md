@@ -86,3 +86,7 @@ The web app will run at http://localhost:8081
 ## Computerization
 
 Developed by the **Computerization** club, **with the assistance of deep neural networks** (to learn more, see [AI Lab](https://github.com/WFLA-AI-Lab)). We are dedicated to helping the community through technology.
+
+## License
+
+[MITNC-1.0](LICENSE) applies only to original contributions by TommyMaHaoKun in this fork. The upstream work by Computerization remains under its [MIT License](LICENSE-Computerization.txt).
